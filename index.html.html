@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethan Strange | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f7f7f4;
+            color: #111;
+            overflow-x: hidden;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(12px);
+            background: rgba(247, 247, 244, .75);
+            z-index: 100;
+        }
+
+        nav h2 {
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #111;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            opacity: .5;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 120px 8%;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero {
+            justify-content: space-between;
+            gap: 80px;
+        }
+
+        .hero-text {
+            max-width: 650px;
+        }
+
+        .hero-text h1 {
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 16px 34px;
+            border: 2px solid #111;
+            color: #111;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .button:hover {
+            background: #111;
+            color: white;
+        }
+
+        .hero-image {
+            width: 420px;
+            height: 520px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #d7d7d7, #efefef);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+        }
+
+        .content {
+            max-width: 900px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            margin-bottom: 30px;
+            padding: 30px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, .05);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #111;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 40px;
+        }
+
+        footer {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 1s;
+        }
+
+        .fade.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media(max-width:900px) {
+
+            .hero {
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .hero-image {
+                width: 100%;
+                max-width: 350px;
+                height: 420px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <h2>Ethan Strange</h2>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text fade">
+
+            <h1>Hello,<br>I'm Ethan.</h1>
+
+            <p>
+                Student-athlete, honor roll student, and aspiring professional with strong
+                customer service skills, leadership experience through varsity lacrosse,
+                and a passion for learning new languages and developing meaningful
+                connections.
+            </p>
+
+            <a class="button" href="#about">Learn More</a>
+
+        </div>
+
+        <div class="hero-image fade">
+            🏆
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <div class="content fade">
+
+            <h2>About Me</h2>
+
+            <div class="card">
+
+                <p>
+                    I'm currently a student at Bishop Ireton High School in Alexandria,
+                    Virginia. I balance academics, athletics, and extracurricular activities,
+                    maintaining Honor Roll status while competing as a three-year varsity
+                    lacrosse player. As an active member of the National Chinese Honor Society,
+                    I enjoy learning languages, developing leadership skills, and preparing
+                    for future opportunities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="education">
+
+        <div class="content fade">
+
+            <h2>Education</h2>
+
+            <div class="card">
+
+                <h3>Bishop Ireton High School</h3>
+
+                <p>Alexandria, Virginia</p>
+
+                <p>August 2022 – Present</p>
+
+                <br>
+
+                <ul>
+
+                    <li>Honor Roll Student</li>
+
+                    <li>National Chinese Honor Society Member</li>
+
+                    <li>3-Year Varsity Lacrosse Letterman</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <div class="content fade">
+
+            <h2>Skills & Interests</h2>
+
+            <div class="skills">
+
+                <div class="skill">Customer Service</div>
+
+                <div class="skill">Varsity Lacrosse</div>
+
+                <div class="skill">Piano</div>
+
+                <div class="skill">Mandarin Chinese</div>
+
+                <div class="skill">Bilingual</div>
+
+                <div class="skill">Leadership</div>
+
+                <div class="skill">Teamwork</div>
+
+                <div class="skill">Communication</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <div class="content fade">
+
+            <h2>Contact</h2>
+
+            <div class="card">
+
+                <p><strong>Email</strong></p>
+
+                <p>EthanStrange515@gmail.com</p>
+
+                <br>
+
+                <p><strong>Phone</strong></p>
+
+                <p>(202) 579-4043</p>
+
+                <br>
+
+                <p><strong>Location</strong></p>
+
+                <p>Pomfret, Maryland</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Ethan Strange</p>
+
+    </footer>
+
+    <script>
+
+        const observer = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add('show');
+
+                }
+
+            })
+
+        })
+
+        document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+
+    </script>
+
+</body>
+
+</html>
